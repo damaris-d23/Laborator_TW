@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="{% static 'CSS/chatbot_style.css' %}">
+</head>
+<body>
+    <nav style="display: flex; gap: 20px; margin-bottom: 20px; flex-wrap: wrap;">
+        <a href="{% url 'home' %}" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Acasă</a>
+        <a href="{% url 'galerie' %}" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Galerie</a>
+        <a href="{% url 'universities' %}" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Universități</a>
+        <a href="{% url 'chatbot' %}" style="color: #a7f3d0; text-decoration: underline; font-weight: bold;">ChatBot</a>
+        <a href="{% url 'login' %}" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Logout</a>
+    </nav>
+    <div class="chat-container" id="chat-container"></div>
+    
+    <form id="chat-form">
+        <input type="text" id="user-input" placeholder="Răspunsul tău...">
+        <button type="submit">Trimite</button>
+    </form>
+
+    <script src="{% static 'JS/chatbot_js.js' %}"></script>
+</body>
+</html>

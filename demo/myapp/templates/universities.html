@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universități</title>
+    <!-- Legătura CSS (Pasul 2) -->
+    <link rel="stylesheet" href="{% static 'CSS/universities_style.css' %}">
+</head>
+<body>
+    <div>
+        <nav style="display: flex; gap: 18px; margin-bottom: 16px; flex-wrap: wrap;">
+            <a href="{% url 'home' %}" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Acasă</a>
+            <a href="{% url 'galerie' %}" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Galerie</a>
+            <a href="{% url 'universities' %}" style="color: #a7f3d0; text-decoration: underline; font-weight: bold;">Universități</a>
+            <a href="{% url 'chatbot' %}" style="color: #4CAF50; text-decoration: none; font-weight: bold;">ChatBot</a>
+            <a href="{% url 'login' %}" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Logout</a>
+        </nav>
+        <h1>Universități din România</h1>
+        
+        <label for="q">Filtru :</label>
+        <input id="q" placeholder="caută după nume..." />
+        
+        <!-- Pas 5: Butonul de Export -->
+        <button id="exportBtn">Export CSV</button>
+        
+        <div id="status" class="status"></div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Nume</th>
+                    <th>Țara</th>
+                    <th>Site</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
+    </div>
+
+    <!-- Pas 4: Integrarea JavaScript -->
+    <script src="{% static 'JS/universities_js.js' %}"></script>
+</body>
+</html>

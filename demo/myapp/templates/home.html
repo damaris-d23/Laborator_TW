@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acasă</title>
+    <link rel="stylesheet" href="{% static 'CSS/home_style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/cursor.css' %}">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Comunitatea de Tehnologii Web 2026</h1>
+            <nav>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="{% url 'galerie' %}">Galerie</a>
+                <a href="{% url 'universities' %}">Universități</a>
+                <a href="{% url 'chatbot' %}">ChatBot</a>
+                <a href="{% url 'login' %}">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="columns">
+            <div class="column">
+                <h2>Lista de facultăți</h2>
+                <p>Aici vei găsi informații detaliate despre facultățile care oferă programe relevante pentru TW.</p>
+                <a href="{% url 'universities' %}" class="btn">Vezi mai mult</a>
+            </div>
+            
+            <div class="column">
+                <h2>Galerie &amp; Tehnologii</h2>
+                <p>Descoperă cele mai noi tehnologii web și explorează galeria foto dinamică a comunității noastre.</p>
+                <a href="{% url 'galerie' %}" class="btn">Vezi galeria</a>
+            </div>
+            
+            <div class="column">
+                <h2>ChatBot</h2>
+                <p>Interacționează cu ChatBot-ul nostru pentru a primi răspunsuri rapide.</p>
+                <a href="{% url 'chatbot' %}" class="btn">Vezi mai mult</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Comunitatea de Tehnologii Web</p>
+            <p>Universitatea de Vest din Timișoara | Facultatea de Informatică</p>
+        </div>
+    </footer>
+
+    <script src="{% static 'JS/cursor.js' %}"></script>
+</body>
+</html>
