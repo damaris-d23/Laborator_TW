@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie Foto - Tehnologii Web</title>
+    <link rel="stylesheet" href="../CSS/galerie.css">
+    <link rel="stylesheet" href="../CSS/cursor.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Comunitatea de Tehnologii Web 2026</h1>
+            <nav>
+                <a href="home.html">Acasă</a>
+                <a href="galerie.html" class="active">Galerie</a>
+                <a href="universities.html">Universități</a>
+                <a href="chatbot.html">ChatBot</a>
+                <a href="login.html">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="gallery-section">
+            <h2>Galerie Foto Dinamică</h2>
+            <p class="gallery-subtitle">Explorează momentele și proiectele comunității de Tehnologii Web. Treci cu mouse-ul peste imagine pentru efect de zoom.</p>
+
+            <div class="carousel-container">
+                <div class="carousel-view">
+                    <img id="carousel-image" src="../MEDIA/g1.jpeg" alt="Carusel">
+                </div>
+                <div class="carousel-meta">
+                    <span id="carousel-caption">Laborator de Dezvoltare Web</span>
+                    <span id="carousel-counter">1 / 3</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Comunitatea de Tehnologii Web</p>
+            <p>Universitatea de Vest din Timișoara | Facultatea de Informatică</p>
+        </div>
+    </footer>
+
+    <script src="../JS/galerie.js"></script>
+    <script src="../JS/cursor.js"></script>
+</body>
+</html>
