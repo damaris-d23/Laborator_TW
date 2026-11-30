@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rețete - Tehnologii Web</title>
+    <link rel="stylesheet" href="{% static 'CSS/meals_style.css' %}">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Comunitatea de Tehnologii Web 2026</h1>
+            <nav>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="{% url 'galerie' %}">Galerie</a>
+                <a href="{% url 'universities' %}">Universități</a>
+                <a href="{% url 'meals' %}" class="active">Rețete</a>
+                <a href="{% url 'chatbot' %}">ChatBot</a>
+                <a href="{% url 'login' %}">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="meals-main">
+        <h2>Căutare Rețete (TheMealDB)</h2>
+
+        <form id="searchForm">
+            <input id="queryInput" type="text" placeholder="Caută o rețetă (ex. pasta, chicken)...">
+            <button id="searchBtn" type="submit">Search</button>
+        </form>
+
+        <p id="status" aria-live="polite"></p>
+        <div id="results"></div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Comunitatea de Tehnologii Web</p>
+            <p>Universitatea de Vest din Timișoara | Facultatea de Informatică</p>
+        </div>
+    </footer>
+
+    <script src="{% static 'JS/meals.js' %}"></script>
+</body>
+</html>
