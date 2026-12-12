@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+}
+
+.container {
+    width: 100%;
+    text-align: center;
+}
+
+header {
+    background-color: #2a323d;
+    color: #ffffff;
+    padding: 30px 0;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+header nav a {
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+header nav a:hover {
+    color: #45a049;
+}
+
+.review-page {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 45px 20px;
+}
+
+.review-form-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 560px;
+    padding: 32px 36px;
+    border-radius: 8px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid #2a323d;
+}
+
+.review-form-card h2 {
+    font-size: 24px;
+    color: #2a323d;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.review-form p {
+    margin-bottom: 18px;
+}
+
+.review-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #2a323d;
+}
+
+.review-form input[type="email"],
+.review-form input[type="text"],
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+.review-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    outline: none;
+    border-color: #4CAF50;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.15);
+}
+
+.errorlist {
+    list-style: none;
+    color: #dc2626;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+
+.btn-submit {
+    padding: 11px 24px;
+    border: none;
+    border-radius: 4px;
+    background-color: #4CAF50;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.btn-submit:hover {
+    background-color: #45a049;
+}
+
+.back-link {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 4px;
+    background-color: #2a323d;
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.25s ease;
+}
+
+.back-link:hover {
+    background-color: #1f252d;
+}
+
+footer {
+    background-color: #2a323d;
+    color: #88929e;
+    padding: 20px 0;
+    margin-top: auto;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer p:last-child {
+    color: #4CAF50;
+}
+
+@media (max-width: 750px) {
+    header nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .review-form-card {
+        padding: 24px 20px;
+    }
+}

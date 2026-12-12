@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Review</title>
+    <link rel="stylesheet" href="{% static 'CSS/delete_review.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/cursor.css' %}">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Comunitatea de Tehnologii Web 2026</h1>
+            <nav>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="{% url 'galerie' %}">Galerie</a>
+                <a href="{% url 'universities' %}">Universități</a>
+                <a href="{% url 'meals' %}">Rețete</a>
+                <a href="{% url 'chatbot' %}">ChatBot</a>
+                <a href="{% url 'login' %}">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="review-page">
+        <section class="delete-card">
+            <h2>Delete Review</h2>
+            <p class="confirm-text">
+                Are you sure you want to delete the review submitted by <strong>{{ review.email }}</strong>?
+            </p>
+            <div class="review-preview">
+                <p><strong>Rating:</strong> {{ review.rating }}/5</p>
+                <p><strong>Comment:</strong> {{ review.comment }}</p>
+            </div>
+            <form method="post" class="delete-form">
+                {% csrf_token %}
+                <div class="delete-actions">
+                    <button type="submit" class="btn-delete-confirm">Delete</button>
+                    <a href="{% url 'home' %}" class="btn-cancel">Cancel</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Comunitatea de Tehnologii Web</p>
+            <p>Universitatea de Vest din Timișoara | Facultatea de Informatică</p>
+        </div>
+    </footer>
+
+    <script src="{% static 'JS/cursor.js' %}"></script>
+</body>
+</html>

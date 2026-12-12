@@ -43,6 +43,34 @@
                 <a href="{% url 'chatbot' %}" class="btn">Vezi mai mult</a>
             </div>
         </section>
+
+        <section class="reviews-section">
+            <div class="reviews-header">
+                <h2>Reviews</h2>
+                <a href="{% url 'submit_review' %}" class="btn btn-leave-review">Leave a Review</a>
+            </div>
+
+            {% if reviews %}
+                <div class="reviews-list">
+                    {% for review in reviews %}
+                        <article class="review-card">
+                            <div class="review-meta">
+                                <span class="review-email">{{ review.email }}</span>
+                                <span class="review-rating">Rating: {{ review.rating }}/5</span>
+                            </div>
+                            <p class="review-date">{{ review.date|date:"d M Y, H:i" }}</p>
+                            <p class="review-comment">{{ review.comment }}</p>
+                            <div class="review-actions">
+                                <a href="{% url 'update_review' review.id %}" class="btn-review btn-update">Update</a>
+                                <a href="{% url 'delete_review' review.id %}" class="btn-review btn-delete">Delete</a>
+                            </div>
+                        </article>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <p class="no-reviews">Nu există încă recenzii. Fii primul care lasă un review!</p>
+            {% endif %}
+        </section>
     </main>
 
     <footer>

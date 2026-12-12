@@ -107,6 +107,139 @@ header nav a:hover {
     background-color: #1f252d;
 }
 
+/* Reviews Section */
+.reviews-section {
+    margin-top: 50px;
+    text-align: left;
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.reviews-header h2 {
+    font-size: 24px;
+    color: #2a323d;
+}
+
+.btn-leave-review {
+    background-color: #4CAF50;
+    color: #ffffff;
+}
+
+.btn-leave-review:hover {
+    background-color: #45a049;
+}
+
+.reviews-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 24px;
+}
+
+.review-card {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-top: 3px solid #4CAF50;
+}
+
+.review-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.review-email {
+    font-weight: bold;
+    color: #2a323d;
+    font-size: 15px;
+    word-break: break-word;
+}
+
+.review-rating {
+    background-color: #2a323d;
+    color: #4CAF50;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.review-date {
+    font-size: 12px;
+    color: #7b8794;
+}
+
+.review-comment {
+    font-size: 14px;
+    color: #444444;
+    line-height: 1.55;
+    flex: 1;
+    margin: 4px 0 8px;
+    white-space: pre-line;
+}
+
+.review-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid #edf2f7;
+}
+
+.btn-review {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background-color 0.25s ease, opacity 0.25s ease;
+}
+
+.btn-update {
+    background-color: #2a323d;
+    color: #4CAF50;
+}
+
+.btn-update:hover {
+    background-color: #1f252d;
+}
+
+.btn-delete {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.btn-delete:hover {
+    background-color: #b91c1c;
+}
+
+.no-reviews {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 8px;
+    text-align: center;
+    color: #666666;
+    font-size: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
 footer {
     background-color: #2a323d;
     color: #88929e;
